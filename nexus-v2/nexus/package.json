@@ -1,0 +1,17 @@
+{
+  "name": "exame-nexus",
+  "version": "2.0.0",
+  "private": true,
+  "description": "EXAME NEXUS — sistema de avaliações com backend seguro (zero dependências de terceiros)",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "NEXUS_ENV=development node --disable-warning=ExperimentalWarning server/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 \"test/*.test.js\"",
+    "test:e2e": "node test-e2e/run.js",
+    "cli": "node --disable-warning=ExperimentalWarning server/cli.js",
+    "seed": "node --disable-warning=ExperimentalWarning server/cli.js seed",
+    "audit:deps": "node scripts/audit-deps.js"
+  }
+}

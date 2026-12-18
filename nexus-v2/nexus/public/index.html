@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>EXAME NEXUS — avaliação técnica multidisciplinar</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topo">
+  <div class="marca"><span class="logo">N</span><div><strong>EXAME NEXUS</strong><small>Avaliação técnica multidisciplinar</small></div></div>
+  <div id="topo-info" class="topo-info"></div>
+  <div id="topo-user" class="topo-user"></div>
+</header>
+
+<main id="app" tabindex="-1"><noscript>Este sistema requer JavaScript.</noscript></main>
+
+<!-- Zoom de imagens -->
+<div id="zoom" class="zoom" hidden role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+  <div class="zoom-barra">
+    <strong id="zoom-titulo">Figura</strong>
+    <div class="zoom-ctl">
+      <button type="button" data-z="out" aria-label="Diminuir">−</button>
+      <span id="zoom-nivel">100%</span>
+      <button type="button" data-z="in" aria-label="Aumentar">+</button>
+      <button type="button" data-z="fit">Ajustar</button>
+      <button type="button" data-z="1">100%</button>
+      <button type="button" data-z="close" class="fechar">Fechar ✕</button>
+    </div>
+  </div>
+  <div id="zoom-palco" class="zoom-palco"><img id="zoom-img" alt="" draggable="false"></div>
+  <p class="zoom-dica">Role o mouse ou use + / − para ampliar; arraste para mover; pinça em telas de toque; Esc fecha.</p>
+</div>
+
+<div id="modal" class="modal" hidden><div class="modal-caixa" role="dialog" aria-modal="true"><div id="modal-corpo"></div></div></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

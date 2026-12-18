@@ -1,0 +1,3 @@
+# O servidor já agenda backups internos (NEXUS_BACKUP_EVERY_H). Este cron copia os .nexusbak para outro host.
+# Os arquivos já são AES-256-GCM; ainda assim use canal autenticado (ssh/rsync).
+17 * * * * nexus rsync -a --ignore-existing /var/backups/nexus/ backup@outro-host:/srv/nexus-backups/

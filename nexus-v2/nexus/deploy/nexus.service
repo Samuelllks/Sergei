@@ -1,0 +1,27 @@
+[Unit]
+Description=EXAME NEXUS
+After=network-online.target
+
+[Service]
+User=nexus
+Group=nexus
+WorkingDirectory=/opt/nexus
+EnvironmentFile=/etc/nexus/nexus.env
+ExecStart=/usr/bin/node --disable-warning=ExperimentalWarning server/index.js
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+CapabilityBoundingSet=
+ReadWritePaths=/var/lib/nexus /var/backups/nexus
+ReadOnlyPaths=/etc/nexus
+
+[Install]
+WantedBy=multi-user.target
